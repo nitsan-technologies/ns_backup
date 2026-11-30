@@ -607,6 +607,10 @@
         <source>The backup storage does not exist.</source>
         <target state="final">Der Sicherungsspeicher existiert nicht.</target>
       </trans-unit>
+      <trans-unit id="storePath.public.warning">
+        <source>Backup store path is web-accessible. Downloads require backend login; prefer a non-public path such as the TYPO3 var directory.</source>
+        <target state="needs-translation">Backup store path is web-accessible. Downloads require backend login; prefer a non-public path such as the TYPO3 var directory.</target>
+      </trans-unit>
       <trans-unit id="something.wrong.here" approved="yes">
         <source>Something is wrong here. Please check you Global Settings</source>
         <target state="final">Hier stimmt etwas nicht. Bitte überprüfen Sie Ihre globalen Einstellungen</target>
