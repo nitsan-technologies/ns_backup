@@ -607,6 +607,10 @@
         <source>The backup storage does not exist.</source>
         <target>crwdns376096:0crwdne376096:0</target>
       </trans-unit>
+      <trans-unit id="storePath.public.warning">
+        <source>Backup store path is web-accessible. Downloads require backend login; prefer a non-public path such as the TYPO3 var directory.</source>
+        <target>crwdns420569:0crwdne420569:0</target>
+      </trans-unit>
       <trans-unit id="something.wrong.here">
         <source>Something is wrong here. Please check you Global Settings</source>
         <target>crwdns376098:0crwdne376098:0</target>
