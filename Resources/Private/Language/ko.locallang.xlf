@@ -607,6 +607,10 @@
         <source>The backup storage does not exist.</source>
         <target state="needs-translation">The backup storage does not exist.</target>
       </trans-unit>
+      <trans-unit id="storePath.public.warning">
+        <source>Backup store path is web-accessible. Downloads require backend login; prefer a non-public path such as the TYPO3 var directory.</source>
+        <target state="needs-translation">Backup store path is web-accessible. Downloads require backend login; prefer a non-public path such as the TYPO3 var directory.</target>
+      </trans-unit>
       <trans-unit id="something.wrong.here">
         <source>Something is wrong here. Please check you Global Settings</source>
         <target state="needs-translation">Something is wrong here. Please check you Global Settings</target>
